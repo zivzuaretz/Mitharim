@@ -1,6 +1,13 @@
 {
   "recent": [
     {
+      "hash": "bc7de79d22d7c2137d60bf915e89af6fea99f6aeb149049617e8ccffaa7dfeba",
+      "type": "file_added",
+      "label": "קובץ חדש",
+      "summary": "⚪ Mitharim | שינוי חדש זוהה\n\n🏢 יצרן: מנורה מבטחים\n📄 עמוד / מסמך: קפסולת השקעות לסוכנים\n📂 קטגוריה: דפי תוכן / הדרכה\n🏷️ סוג: קובץ חדש\n⚠️ רמת חשיבות: נמוכה\n🎯 חומרת שינוי: 🔴 HIGH\n\n━━━━━━━━━━━━━━\n\n🆕",
+      "sentAt": "2026-12-08T08:46:10.528Z"
+    },
+    {
       "hash": "a35b0ef7e54513ef0092a5926e5e6d65365933a31bb320ea4eee68cf7c0b67ec",
       "type": "file_removed",
       "label": "קובץ הוסר",
