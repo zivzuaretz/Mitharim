@@ -5,7 +5,7 @@
     "etag": "W/\"126778-ckmn1E2Cqc9Da05tGZsiNuqnAtw\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:27.124Z",
-    "lastSeenAt": "2026-12-14T05:16:18.235Z",
+    "lastSeenAt": "2026-12-14T22:57:05.396Z",
     "updatedAt": "2026-05-25T19:07:27.124Z",
     "ext": "pdf",
     "size": 1206136
@@ -16,7 +16,7 @@
     "etag": "W/\"129fb0-+NEKBSKWzv1cFmmbAQIBh06LX9w\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:36.136Z",
-    "lastSeenAt": "2026-12-14T05:16:28.155Z",
+    "lastSeenAt": "2026-12-14T22:57:15.290Z",
     "updatedAt": "2026-05-25T19:07:36.136Z",
     "ext": "pdf",
     "size": 1220528
@@ -27,7 +27,7 @@
     "etag": "W/\"e1ae-iyycg/SM4VDrrN55r0z91E+cDes\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:36.867Z",
-    "lastSeenAt": "2026-12-14T05:16:30.248Z",
+    "lastSeenAt": "2026-12-14T22:57:17.489Z",
     "updatedAt": "2026-05-25T19:07:36.867Z",
     "ext": "pdf",
     "size": 57774
@@ -38,7 +38,7 @@
     "etag": "W/\"2522c-CvIqlmZ3X4Kp78Fwsmf0sYJkHk4\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:37.482Z",
-    "lastSeenAt": "2026-12-14T05:16:31.341Z",
+    "lastSeenAt": "2026-12-14T22:57:18.606Z",
     "updatedAt": "2026-05-25T19:07:37.482Z",
     "ext": "pdf",
     "size": 152108
@@ -49,7 +49,7 @@
     "etag": "W/\"223ef-rDT1IsIquIvvYeNk8T9fSklubDQ\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:38.138Z",
-    "lastSeenAt": "2026-12-14T05:16:32.297Z",
+    "lastSeenAt": "2026-12-14T22:57:19.521Z",
     "updatedAt": "2026-05-25T19:07:38.138Z",
     "ext": "pdf",
     "size": 140271
@@ -60,7 +60,7 @@
     "etag": "W/\"fa5a-ZZEX7NLIdQvVsDWAql3M/BwBw7g\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:38.646Z",
-    "lastSeenAt": "2026-12-14T05:16:33.290Z",
+    "lastSeenAt": "2026-12-14T22:57:20.470Z",
     "updatedAt": "2026-05-25T19:07:38.646Z",
     "ext": "pdf",
     "size": 64090
@@ -71,21 +71,10 @@
     "etag": "W/\"19219-P7yfr2tFC93qrG3Sos6gmlfoldc\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:39.449Z",
-    "lastSeenAt": "2026-12-14T05:16:34.263Z",
+    "lastSeenAt": "2026-12-14T22:57:21.454Z",
     "updatedAt": "2026-05-25T19:07:39.449Z",
     "ext": "pdf",
     "size": 102937
-  },
-  "https://www.meitav.co.il/media/lklfqndh/%D7%9E%D7%99%D7%98%D7%91-%D7%92%D7%9E%D7%9C-%D7%95%D7%A4%D7%A0%D7%A1%D7%99%D7%94-%D7%9E%D7%A8%D7%95%D7%9B%D7%96.pdf": {
-    "filename": "מיטב-גמל-ופנסיה-מרוכז.pdf",
-    "hash": "3191de82c34ce5d8df9d898c5be073a587ec008580ca9112c88d41151a39c749",
-    "etag": "W/\"10ad2e-eOGNtFee/pPcTLVXedANnAp9qOU\"",
-    "lastModified": null,
-    "firstSeenAt": "2026-05-25T19:07:40.865Z",
-    "lastSeenAt": "2026-12-14T05:16:36.664Z",
-    "updatedAt": "2026-05-25T19:07:40.865Z",
-    "ext": "pdf",
-    "size": 1092910
   },
   "https://www.meitav.co.il/media/kvajstb0/%D7%A2%D7%9C%D7%95%D7%9F.pdf": {
     "filename": "עלון.pdf",
@@ -93,7 +82,7 @@
     "etag": "W/\"529f3-ZLh/GrLmk+QNdqwcy4vHHIUeZg8\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:41.768Z",
-    "lastSeenAt": "2026-12-14T05:16:38.937Z",
+    "lastSeenAt": "2026-12-14T22:57:23.674Z",
     "updatedAt": "2026-06-06T21:51:30.206Z",
     "ext": "pdf",
     "size": 338419
@@ -104,7 +93,7 @@
     "etag": "W/\"5deda-HG79NgmYli2gnIfl/hKX1mKLiJc\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:43.205Z",
-    "lastSeenAt": "2026-12-14T05:16:40.312Z",
+    "lastSeenAt": "2026-12-14T22:57:25.021Z",
     "updatedAt": "2026-06-05T14:16:55.443Z",
     "ext": "pdf",
     "size": 384730
@@ -115,7 +104,7 @@
     "etag": "W/\"a2e9d-RYL5dGwxIvTMzdFdF9MllTROEKQ\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:44.201Z",
-    "lastSeenAt": "2026-12-14T05:16:42.089Z",
+    "lastSeenAt": "2026-12-14T22:57:26.590Z",
     "updatedAt": "2026-05-25T19:07:44.201Z",
     "ext": "pdf",
     "size": 667293
@@ -126,7 +115,7 @@
     "etag": "W/\"9701f-qKpngPH/e1TWRz+png/cYjw3VnA\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:45.151Z",
-    "lastSeenAt": "2026-12-14T05:16:43.663Z",
+    "lastSeenAt": "2026-12-14T22:57:28.224Z",
     "updatedAt": "2026-05-25T19:07:45.151Z",
     "ext": "pdf",
     "size": 618527
@@ -137,7 +126,7 @@
     "etag": "W/\"6c739-9BVsCY0uoLhFPM9ctCu6YdxkKEU\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:45.983Z",
-    "lastSeenAt": "2026-12-14T05:16:45.273Z",
+    "lastSeenAt": "2026-12-14T22:57:29.612Z",
     "updatedAt": "2026-05-25T19:07:45.983Z",
     "ext": "pdf",
     "size": 444217
@@ -148,7 +137,7 @@
     "etag": "W/\"f4153-jasHrM/BOZ1plE3qZyMzTC+aOXM\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:47.318Z",
-    "lastSeenAt": "2026-12-14T05:16:47.286Z",
+    "lastSeenAt": "2026-12-14T22:57:31.682Z",
     "updatedAt": "2026-05-25T19:07:47.318Z",
     "ext": "pdf",
     "size": 999763
@@ -159,7 +148,7 @@
     "etag": "W/\"711128-SXoHXmHs7vHYx19vDFYVZURx54w\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:52.876Z",
-    "lastSeenAt": "2026-12-14T05:17:12.222Z",
+    "lastSeenAt": "2026-12-14T22:57:41.853Z",
     "updatedAt": "2026-05-25T19:07:52.876Z",
     "ext": "pdf",
     "size": 7409960
@@ -170,7 +159,7 @@
     "etag": "W/\"442fe7-eJoeKY7+cH17NMKWKXTPeaxaGZw\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:07:56.413Z",
-    "lastSeenAt": "2026-12-14T05:17:18.637Z",
+    "lastSeenAt": "2026-12-14T22:57:47.932Z",
     "updatedAt": "2026-05-25T19:07:56.413Z",
     "ext": "pdf",
     "size": 4468711
@@ -181,7 +170,7 @@
     "etag": "W/\"670de-hpokgXGdyZcLwFiKf2PlaOk2tNs\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:08:01.888Z",
-    "lastSeenAt": "2026-12-14T05:17:21.856Z",
+    "lastSeenAt": "2026-12-14T22:57:51.249Z",
     "updatedAt": "2026-05-25T19:08:01.888Z",
     "ext": "pdf",
     "size": 422110
@@ -192,7 +181,7 @@
     "etag": "W/\"8e98d-7tIIxf0harDMGeCCMrPq2INVQ5A\"",
     "lastModified": null,
     "firstSeenAt": "2026-05-25T19:08:03.326Z",
-    "lastSeenAt": "2026-12-14T05:17:23.603Z",
+    "lastSeenAt": "2026-12-14T22:57:52.740Z",
     "updatedAt": "2026-05-25T19:08:03.326Z",
     "ext": "pdf",
     "size": 584077
@@ -203,7 +192,7 @@
     "etag": "W/\"15b40a-XYMFd8RZwwrtXE1hgZWB6CAFcsk\"",
     "lastModified": null,
     "firstSeenAt": "2026-06-07T10:55:54.554Z",
-    "lastSeenAt": "2026-12-14T05:16:15.891Z",
+    "lastSeenAt": "2026-12-14T22:57:03.008Z",
     "updatedAt": "2026-06-07T10:55:54.554Z",
     "ext": "pdf",
     "size": 1422346
@@ -214,7 +203,7 @@
     "etag": "W/\"5f55-zFuGeBmHOURg9m6TUuO+4WYFdlE\"",
     "lastModified": null,
     "firstSeenAt": "2026-07-27T11:44:01.008Z",
-    "lastSeenAt": "2026-12-14T05:16:37.523Z",
+    "lastSeenAt": "2026-12-14T22:57:22.439Z",
     "updatedAt": "2026-07-27T11:44:01.008Z",
     "ext": "pdf",
     "size": 24405
@@ -225,7 +214,7 @@
     "etag": "W/\"15a4d2-xKG0uk3Mlt2zRWxi6qs+5A4ZhHw\"",
     "lastModified": null,
     "firstSeenAt": "2026-07-27T11:44:21.762Z",
-    "lastSeenAt": "2026-12-14T05:17:26.318Z",
+    "lastSeenAt": "2026-12-14T22:57:55.258Z",
     "updatedAt": "2026-07-27T11:44:21.762Z",
     "ext": "pdf",
     "size": 1418450
@@ -236,7 +225,7 @@
     "etag": "W/\"bbd5f-jIwTLpCXys/icMnPb9CrZBXy7Qw\"",
     "lastModified": null,
     "firstSeenAt": "2026-10-20T14:26:36.312Z",
-    "lastSeenAt": "2026-12-14T05:16:25.882Z",
+    "lastSeenAt": "2026-12-14T22:57:13.123Z",
     "updatedAt": "2026-10-20T14:26:36.312Z",
     "ext": "pdf",
     "size": 769375
@@ -247,7 +236,7 @@
     "etag": "W/\"c66e8-8IitgCQz1hXvX0FG4hx+xJIQvbE\"",
     "lastModified": null,
     "firstSeenAt": "2026-10-25T14:12:34.877Z",
-    "lastSeenAt": "2026-12-14T05:17:20.459Z",
+    "lastSeenAt": "2026-12-14T22:57:49.716Z",
     "updatedAt": "2026-10-25T14:12:34.877Z",
     "ext": "pdf",
     "size": 812776
@@ -258,7 +247,7 @@
     "etag": "W/\"3faea-svZ3DZK05UiLoWc3gaSky2hy7EA\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-12T16:21:59.758Z",
-    "lastSeenAt": "2026-12-14T05:16:29.450Z",
+    "lastSeenAt": "2026-12-14T22:57:16.625Z",
     "updatedAt": "2026-11-12T16:21:59.758Z",
     "ext": "pdf",
     "size": 260842
@@ -269,7 +258,7 @@
     "etag": "W/\"51e7d-JfZrJz+JBvhsmFrYpmXFKGbNXbM\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-22T21:56:18.563Z",
-    "lastSeenAt": "2026-12-14T05:16:19.498Z",
+    "lastSeenAt": "2026-12-14T22:57:06.709Z",
     "updatedAt": "2026-11-22T21:56:18.563Z",
     "ext": "pdf",
     "size": 335485
@@ -280,7 +269,7 @@
     "etag": "W/\"26cab-8jpz+9d1+QSMhp3vEUUXMdi6iZo\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-22T21:56:20.156Z",
-    "lastSeenAt": "2026-12-14T05:16:20.611Z",
+    "lastSeenAt": "2026-12-14T22:57:07.818Z",
     "updatedAt": "2026-11-22T21:56:20.156Z",
     "ext": "pdf",
     "size": 158891
@@ -291,7 +280,7 @@
     "etag": "W/\"19e80-JIHaJmYzgbRNTTWFpL1d3gFs82Y\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-22T21:56:21.489Z",
-    "lastSeenAt": "2026-12-14T05:16:21.553Z",
+    "lastSeenAt": "2026-12-14T22:57:08.784Z",
     "updatedAt": "2026-11-22T21:56:21.489Z",
     "ext": "pdf",
     "size": 106112
@@ -302,7 +291,7 @@
     "etag": "W/\"7d479-3CIEpgrbYGyF4u0Aluvcxe805f8\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-22T21:56:23.659Z",
-    "lastSeenAt": "2026-12-14T05:16:23.090Z",
+    "lastSeenAt": "2026-12-14T22:57:10.294Z",
     "updatedAt": "2026-11-22T21:56:23.659Z",
     "ext": "pdf",
     "size": 513145
@@ -313,7 +302,7 @@
     "etag": "W/\"1a19c-mNOQpKgTer0TBzngq6HZjme0Hpg\"",
     "lastModified": null,
     "firstSeenAt": "2026-11-22T21:56:24.999Z",
-    "lastSeenAt": "2026-12-14T05:16:24.060Z",
+    "lastSeenAt": "2026-12-14T22:57:11.233Z",
     "updatedAt": "2026-11-22T21:56:24.999Z",
     "ext": "pdf",
     "size": 106908
@@ -324,7 +313,7 @@
     "etag": "W/\"6a7ec-w1Yc/LBFJYO5hjdo3l8AI/WN9Gg\"",
     "lastModified": null,
     "firstSeenAt": "2026-12-09T19:20:33.488Z",
-    "lastSeenAt": "2026-12-14T05:17:27.906Z",
+    "lastSeenAt": "2026-12-14T22:57:56.619Z",
     "updatedAt": "2026-12-09T19:20:33.488Z",
     "ext": "pdf",
     "size": 436204
